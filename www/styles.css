@@ -1,0 +1,112 @@
+/* adjust link colour */
+a {   
+  color: #0A5400;
+  text-decoration-line: underline;
+}
+
+/* colour of link when hovering */
+a:hover {
+  color: #21A300; 
+}
+
+
+div.modal-footer a {
+  text-decoration: underline !important;
+}
+
+/* SORTEE conference heading */
+h1 { 
+  color: #0A5400;
+}
+
+/* title of the popup cell */
+.modal-header { 
+  color: #0A5400; 
+  padding: 10px;
+  background-image: url('background.jpg');
+  background-size: 100% auto;
+
+}
+
+/* Clip background image (above) to modal dialog window */
+.modal-content {
+  overflow: hidden;
+}
+
+.background { 
+  background-image: url('background.jpg');
+  background-size: 100% auto;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  flex-wrap: wrap;
+  margin: 0px 0px 15px 0px; /* top,left, bottom and right margin */
+  padding: 0px;
+}
+
+/* change colour of selected cell */
+table.dataTable tbody td.selected {
+  background-color: #63AB77 !important;
+}
+
+/* Add border to table header */
+table.dataTable>thead>tr>th, table.dataTable>thead>tr>td {
+  border: 1px solid rgba(0, 0, 0, 0.15) !important;
+  border-collapse: collapse !important;
+  background-color: rgba(0,0,0,0.045);
+}
+
+/* Adjust text wrapping in cells with given class */
+table.dataTable tbody tr td .cell-content {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;  
+  overflow: hidden;
+  white-space: normal;
+}
+
+table.dataTable tbody tr td {
+  /* Prevent text from overflowing when cell is too narrow */
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+table.dataTable thead th {
+  /* Constrain header to be the same size as the columns below */
+  white-space: normal;
+  overflow: hidden;
+  max-width: 0;
+}
+
+/* Limit datatable shrinkage */
+table.dataTable {
+  min-width: 740px;
+  overflow-x: auto;
+}
+
+/* Improve design of buttons and search bar at the top of the table */
+.dt-button{
+  border-radius: 6px !important;
+  background: #F2F2F2 !important;
+  padding: .3em .8em !important;
+}
+
+.dt-button:hover{
+  background: #E6E6E6 !important;
+}
+
+.dataTables_wrapper .dataTables_filter input {
+  border-radius: 6px !important;
+  padding: .3em .5em !important;
+}
+
+/* remove left and right margins */
+.container-fluid {
+  padding: 0px;
+}
+
+.container {
+  padding: 10px 0 10px 10px;
+  margin: 0px;
+  max-width: 680px;
+}
